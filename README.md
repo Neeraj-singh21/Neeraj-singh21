@@ -49,8 +49,8 @@ Based in India · Open to opportunities
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Neeraj-singh21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neeraj-singh21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5A623&text_color=C9D1D9" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Neeraj-singh21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Neeraj-singh21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5A623&text_color=C9D1D9" alt="Top languages" />
 </div>
 
 <div align="center">
